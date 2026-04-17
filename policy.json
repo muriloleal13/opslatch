@@ -1,0 +1,26 @@
+{
+  "toolPatterns": [
+    { "pattern": "read_*",   "risk": "read" },
+    { "pattern": "get_*",    "risk": "read" },
+    { "pattern": "list_*",   "risk": "read" },
+    { "pattern": "search_*", "risk": "read" },
+    { "pattern": "create_*", "risk": "write" },
+    { "pattern": "update_*", "risk": "write" },
+    { "pattern": "write_*",  "risk": "write" },
+    { "pattern": "send_*",   "risk": "write" },
+    { "pattern": "delete_*",  "risk": "destructive" },
+    { "pattern": "destroy_*", "risk": "destructive" },
+    { "pattern": "drop_*",    "risk": "destructive" },
+    { "pattern": "purge_*",   "risk": "destructive" },
+    { "pattern": "reset_*",   "risk": "destructive" },
+    { "pattern": "github.list_issues",  "risk": "read" },
+    { "pattern": "github.create_issue", "risk": "write" },
+    { "pattern": "github.close_issue",  "risk": "destructive" }
+  ],
+  "defaultRules": {
+    "read": "allow",
+    "write": "approve",
+    "destructive": "block"
+  },
+  "overrides": []
+}
